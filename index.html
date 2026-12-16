@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Pendataan Minat dan Bakat Calon Kader · GMNI Fisipol UGM</title>
+<meta name="description" content="Ceritakan apa yang ingin kamu pelajari, biro yang kamu incar, dan instansi yang ingin kamu kenal. DPK GMNI Fisipol UGM 2026/2027.">
+<meta name="theme-color" content="#370E5B">
+<link rel="icon" href="assets/perisai-gmni.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --ink:#370E5B;--purple:#4B1C80;--purple-2:#5E2A97;--yellow:#FFC629;--yellow-2:#FFD960;--cream:#FFF6E3;--red:#D31F2B;--red-d:#B01722;--white:#FFFDF7;
+  --text:"Plus Jakarta Sans",system-ui,sans-serif;
+  --r:16px;--r-s:12px;
+  --m:clamp(1rem,4vw,2.5rem);
+  --ease:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--yellow);color:var(--ink);font:400 1.0625rem/1.6 var(--text);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(var(--m),env(safe-area-inset-left));padding-right:max(var(--m),env(safe-area-inset-right))}
+h1,h2,h3,h4,legend{font-family:var(--text);font-weight:800;letter-spacing:-.035em;margin:0}
+p{margin:0 0 .9rem;max-width:62ch}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+::selection{background:var(--red);color:var(--white)}
+.pola{height:clamp(44px,6vw,72px);background:url(assets/pola-ktd.jpg) repeat-x 0 0/auto 100%}
+.js .pola{animation:geser 90s linear infinite}
+@keyframes geser{to{background-position:-5080px 0}}
+
+/* bar */
+.bar{background:var(--ink);color:var(--yellow)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.org{display:flex;align-items:center;gap:.7rem;font-weight:800;text-decoration:none;line-height:1.15}
+.org small{display:block;font-weight:600;font-size:.82rem;color:var(--white)}
+.org img{width:34px;height:auto}
+.bar nav{display:flex;gap:clamp(.9rem,3vw,2rem);align-items:center}
+.bar nav a{text-decoration:none;font-weight:700}
+.bar nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.bar nav .go{background:var(--red);color:var(--white);padding:.6rem 1.1rem;border-radius:999px}
+@media(max-width:560px){.bar nav .hide-s{display:none}}
+
+/* hero */
+.hero{position:relative;padding:clamp(2.5rem,6vw,5rem) 0 clamp(3rem,7vw,6rem);overflow:hidden}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.hero h1{font-size:clamp(3.4rem,7.2vw,6.6rem);line-height:.92;color:var(--ink)}
+.hero h1 span{display:block;white-space:nowrap}
+.hero h1 span:first-child{color:var(--red)}
+.hero .lead{font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.45;font-weight:600;margin-top:clamp(1.25rem,2.5vw,2rem);max-width:40ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;margin-top:clamp(1.5rem,3vw,2.25rem)}
+.hero .meta p{margin:0;font-size:1rem;font-weight:600;max-width:26ch}
+.foto{margin:0;background:var(--white);padding:10px 10px 0;border-radius:20px;transform:rotate(2.5deg);border-bottom:10px solid var(--red)}
+.foto img{border-radius:12px;width:100%;aspect-ratio:905/395;object-fit:cover;animation:drift 16s var(--ease) infinite alternate}
+.foto figcaption{display:inline-block;background:var(--purple);color:var(--white);font-weight:800;font-size:1.05rem;padding:.45rem 1rem;border-radius:10px;transform:translate(-22px,-20px) rotate(-2deg)}
+.foto-wrap{overflow:hidden;border-radius:12px}
+@keyframes drift{to{transform:scale(1.06)}}
+.tanggal{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:clamp(1rem,2vw,1.5rem);transform:rotate(-1.2deg)}
+.tanggal span{background:var(--white);border-radius:var(--r-s);padding:.6rem .9rem;font-weight:700;font-size:.98rem}
+.tanggal span b{display:block;color:var(--red);font-size:1.15rem}
+.spark{position:absolute;width:28px;height:28px;color:var(--white);pointer-events:none}
+.spark.s2{color:var(--red);width:20px;height:20px}
+.spark.s3{color:var(--purple);width:24px;height:24px}
+.js .spark{animation:twinkle 3.2s ease-in-out infinite}
+.spark.s2{animation-delay:1.1s}.spark.s3{animation-delay:2s}
+@keyframes twinkle{50%{transform:scale(.6) rotate(20deg);opacity:.6}}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.foto{max-width:560px}}
+
+/* paths */
+.paths{background:var(--cream);padding:clamp(5rem,11vw,9rem) 0 clamp(4rem,9vw,8rem)}
+.paths h2,.struktur h2,.form-head h2{font-size:clamp(2.5rem,6vw,4.75rem);line-height:.98;max-width:16ch}
+.paths .intro{margin-top:1.25rem;font-size:1.2rem;max-width:52ch}
+.path-list{list-style:none;margin:clamp(2.5rem,5vw,4rem) 0 0;padding:0;display:grid;gap:clamp(.75rem,1.5vw,1rem)}
+.path-list li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:1rem clamp(1.5rem,4vw,4rem);align-items:center;padding:clamp(1.4rem,3vw,2.25rem) clamp(1.25rem,3vw,2.5rem);border-radius:24px}
+.path-list li:nth-child(1){background:var(--purple);color:var(--white)}
+.path-list li:nth-child(2){background:var(--red);color:var(--white)}
+.path-list li:nth-child(3){background:var(--yellow);color:var(--ink)}
+.path-list .word{font:800 clamp(3rem,8.5vw,7rem)/.9 var(--text);letter-spacing:-.045em}
+.path-list li:nth-child(1) .word{color:var(--yellow)}
+.path-list p{font-size:1.1rem;margin:0}
+.path-list p strong{display:block;font-size:1.3rem;margin-bottom:.35rem}
+@media(max-width:720px){.path-list li{grid-template-columns:1fr}}
+
+/* struktur */
+.struktur{background:var(--ink);color:var(--white);padding:clamp(5rem,11vw,9rem) 0}
+.struktur h2{color:var(--yellow)}
+.struktur .intro{margin-top:1.25rem;font-size:1.15rem;max-width:54ch}
+.struktur .intro b{color:var(--yellow)}
+.inti{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(1.5rem,3vw,2.5rem) clamp(1rem,3vw,2.5rem);margin:clamp(3rem,6vw,5rem) 0}
+.inti > div{grid-column:span 4}
+.inti > div.kom{grid-column:span 12;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1rem clamp(1.5rem,4vw,4rem);align-items:center;background:var(--yellow);color:var(--ink);padding:clamp(1.25rem,3vw,2.5rem);border-radius:24px}
+.inti h3{font-size:clamp(1.4rem,2.4vw,1.9rem);line-height:1.05;color:var(--yellow);margin:0 0 .3rem}
+.kom h3{font-size:clamp(2.2rem,5vw,3.8rem);color:var(--red)}
+.name{font-weight:800;font-size:1.06rem;margin:0 0 .6rem}
+.inti p{font-size:1rem}
+.inti p:last-child{margin:0}
+@media(max-width:900px){.inti > div{grid-column:span 6}}
+@media(max-width:600px){.inti > div,.inti > div.kom{grid-column:span 12}.inti > div.kom{grid-template-columns:1fr}}
+
+.bidang{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,5vw,4.5rem)}
+.bidang h3{font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1;margin-bottom:.4rem;color:var(--yellow)}
+.bidang .koor{margin:0 0 1.5rem;font-weight:700}
+.bidang .koor span{display:block;font-weight:400;opacity:.92;font-size:.98rem;margin-top:.25rem}
+.biro{background:var(--purple);padding:clamp(1.1rem,2.2vw,1.6rem);margin-bottom:.7rem;border-radius:var(--r);transition:background-color .2s,transform .2s var(--ease)}
+.biro.is-1,.biro.is-2{background:var(--yellow);color:var(--ink);transform:rotate(-.6deg)}
+.biro .top{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start}
+.biro h4{font-size:clamp(1.25rem,2.1vw,1.55rem);line-height:1.1}
+.biro .kabiro{margin:.35rem 0 .7rem;font-weight:700;font-size:.98rem}
+.biro p.jd{font-size:1rem;margin:0}
+.pick{flex:none;border:0;border-radius:999px;background:var(--red);color:var(--white);font:700 .92rem/1 var(--text);padding:.7rem 1rem;cursor:pointer;transition:transform .16s var(--ease),background-color .16s;min-height:44px}
+.pick:hover{background:var(--red-d)}
+.pick:active{transform:scale(.95)}
+.biro.is-1 .pick,.biro.is-2 .pick{background:var(--ink)}
+@media(max-width:860px){.bidang{grid-template-columns:1fr}}
+
+/* form */
+.isi{padding:clamp(5rem,11vw,9rem) 0 clamp(4rem,8vw,7rem)}
+.form-head p{margin-top:1.25rem;font-size:1.15rem;max-width:56ch}
+.layout{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(2rem,5vw,5rem);margin-top:clamp(2.5rem,5vw,4rem);align-items:start}
+@media(max-width:980px){.layout{grid-template-columns:1fr}}
+fieldset{border:0;margin:0 0 clamp(1.25rem,3vw,2rem);padding:clamp(1.25rem,3vw,2.25rem);min-width:0;background:var(--cream);border-radius:24px}
+legend{float:left;width:100%;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.05;padding:0;margin-bottom:.4rem;color:var(--purple)}
+legend + *{clear:both}
+.hint{font-size:1rem;margin:0 0 1.4rem}
+.f{margin-bottom:1.25rem}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+@media(max-width:560px){.row2{grid-template-columns:1fr}}
+label.l,.l{display:block;font-weight:700;margin-bottom:.4rem}
+.l small{font-weight:400}
+.req{color:var(--red)}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;font:500 1.0625rem/1.4 var(--text);color:var(--ink);background:var(--white);border:2px solid var(--ink);border-radius:var(--r-s);padding:.8rem .95rem;min-height:52px;transition:border-color .15s}
+textarea{min-height:120px;resize:vertical}
+select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23370E5B' stroke-width='2.4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;padding-right:2.6rem}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(211,31,43,.3);outline-offset:0;border-color:var(--red)}
+.f.bad input,.f.bad select,.f.bad textarea{border-color:var(--red)}
+.err{display:none;color:var(--red);font-weight:700;font-size:.95rem;margin-top:.35rem}
+.f.bad .err,.group.bad .err{display:block}
+
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1rem;background:var(--white);border:2px solid var(--ink);border-radius:999px;font-weight:600;font-size:.96rem;transition:background-color .15s,color .15s,transform .15s var(--ease);user-select:none}
+.chip input:checked + span{background:var(--purple);border-color:var(--purple);color:var(--white)}
+.chip input:focus-visible + span{outline:3px solid var(--red);outline-offset:2px}
+.chip:active span{transform:scale(.95)}
+
+.jalur{display:grid;gap:.6rem}
+.jalur-item{background:var(--white);padding:1rem 1.1rem;border-radius:var(--r);border:2px solid transparent;transition:background-color .2s}
+.jalur-item > label{display:flex;gap:.8rem;align-items:flex-start;cursor:pointer}
+.jalur-item input[type=checkbox]{width:24px;height:24px;accent-color:var(--red);margin:.15rem 0 0;flex:none}
+.jalur-item b{font-size:1.3rem;font-weight:800;letter-spacing:-.02em;display:block;line-height:1.2}
+.jalur-item .sub{display:block;font-size:.98rem;margin-top:.2rem}
+.more{display:none;margin-top:1rem}
+.jalur-item.on{background:var(--purple);color:var(--white)}
+.jalur-item.on .more{display:block}
+.jalur-item.on .chip span{border-color:var(--white)}
+.jalur-item.on .chip input:checked + span{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+
+.radios{display:flex;flex-wrap:wrap;gap:.5rem}
+
+.inst{background:var(--white);padding:1.1rem;margin-bottom:.75rem;border-radius:var(--r)}
+.inst .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:.75rem}
+.inst .top b{font-size:1.2rem;font-weight:800}
+.linkbtn{background:none;border:0;color:var(--red);font:700 1rem var(--text);cursor:pointer;padding:.5rem 0;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.addbtn{background:var(--purple);color:var(--white);border:0;border-radius:999px;font:700 1rem var(--text);padding:.85rem 1.3rem;cursor:pointer;min-height:48px;transition:transform .16s var(--ease),background-color .16s}
+.addbtn:hover{background:var(--purple-2)}
+.addbtn:active{transform:scale(.96)}
+.addbtn[hidden]{display:none}
+.note{background:var(--yellow);padding:1rem 1.2rem;font-size:1rem;margin-bottom:1.25rem;border-radius:var(--r);font-weight:500}
+.note p{margin:0}
+
+.consent{display:flex;gap:.8rem;align-items:flex-start;font-size:1rem;cursor:pointer}
+.consent input{width:24px;height:24px;accent-color:var(--red);margin:.1rem 0 0;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;border:0;border-radius:999px;background:var(--red);color:var(--white);font:800 1.125rem/1 var(--text);padding:1.1rem 1.8rem;text-decoration:none;cursor:pointer;transition:transform .16s var(--ease),background-color .16s}
+.btn:hover{background:var(--red-d)}
+.btn:active{transform:scale(.96)}
+.btn[disabled]{opacity:.6;cursor:progress}
+.submit-row{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center;margin-top:1.5rem}
+.submit-row p{margin:0;font-size:.98rem;font-weight:600}
+.status{font-weight:800;margin-top:1rem;min-height:1.5em}
+.status.bad{color:var(--red-d)}
+
+/* kartu */
+.kartu{position:sticky;top:1.25rem;background:var(--purple);color:var(--white);padding:clamp(1.25rem,2.5vw,2rem);border-radius:24px}
+.kartu h3{font-size:clamp(1.5rem,2.6vw,1.9rem);line-height:1;margin-bottom:1rem;color:var(--yellow)}
+.kartu dl{margin:0}
+.kartu dt{font-weight:700;font-size:.92rem;color:var(--yellow-2);margin-top:1rem}
+.kartu dd{margin:.15rem 0 0;font-size:1.05rem;font-weight:600;overflow-wrap:anywhere}
+.kartu dd.empty{opacity:.6;font-weight:400}
+.kartu .nm{font-size:clamp(2rem,3.6vw,2.7rem);font-weight:800;letter-spacing:-.04em;line-height:1;margin:0;overflow-wrap:anywhere}
+.kartu .sp{margin:.4rem 0 0;font-size:1rem}
+.prog{margin-top:1.5rem;background:var(--ink);height:12px;border-radius:999px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--yellow);border-radius:999px;transition:width .4s var(--ease)}
+.prog-t{font-size:.95rem;margin:.5rem 0 0;font-weight:600}
+@media(max-width:980px){.kartu{position:static;order:2}}
+
+/* selesai */
+.done{display:none;background:var(--purple);color:var(--white);padding:clamp(1.5rem,4vw,3rem);border-radius:24px}
+.done.show{display:block}
+.done h3{font-size:clamp(2.2rem,5.5vw,4rem);line-height:1;margin-bottom:1rem;color:var(--yellow)}
+.done p{font-size:1.15rem}
+.done .btn{margin-top:.5rem}
+
+/* footer */
+footer{background:var(--ink);color:var(--white)}
+footer .inner{padding-top:clamp(3.5rem,8vw,6rem);padding-bottom:2.5rem}
+footer .big{display:flex;align-items:center;gap:clamp(1rem,3vw,2rem);font:800 clamp(2.6rem,9vw,8rem)/.95 var(--text);letter-spacing:-.05em;margin:0 0 2.5rem;color:var(--yellow);max-width:none}
+footer .big img{width:clamp(64px,10vw,140px);height:auto;flex:none}
+footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem 2rem;font-size:1rem}
+footer .cols p{margin:0}
+@media(max-width:720px){footer .cols{grid-template-columns:1fr}}
+
+/* motion */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+.js .foto.rv.in{transform:rotate(2.5deg)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+  .js .foto.rv{transform:rotate(2.5deg)}
+  .foto img,.js .pola,.js .spark{animation:none}
+  *{transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="org" href="#top"><img src="assets/perisai-gmni.png" alt="" width="256" height="308"><span>GMNI Fisipol UGM<small>Dewan Pengurus Komisariat</small></span></a>
+    <nav aria-label="Navigasi">
+      <a href="#jalur" class="hide-s">Jalur belajar</a>
+      <a href="#struktur" class="hide-s">Struktur</a>
+      <a href="#isi" class="go">Isi form</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="pola" aria-hidden="true"></div>
+<section class="hero">
+  <svg class="spark" style="top:12%;left:52%" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.8 6.6 4.9 10.9 12 12-7.1 1.1-11.2 5.4-12 12-.8-6.6-4.9-10.9-12-12C7.1 10.9 11.2 6.6 12 0z"/></svg>
+  <svg class="spark s2" style="top:78%;left:46%" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.8 6.6 4.9 10.9 12 12-7.1 1.1-11.2 5.4-12 12-.8-6.6-4.9-10.9-12-12C7.1 10.9 11.2 6.6 12 0z"/></svg>
+  <svg class="spark s3" style="top:8%;right:6%" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.8 6.6 4.9 10.9 12 12-7.1 1.1-11.2 5.4-12 12-.8-6.6-4.9-10.9-12-12C7.1 10.9 11.2 6.6 12 0z"/></svg>
+  <div class="wrap hero-grid"><div>
+    <h1 class="rv"><span>Mau tumbuh</span> <span>ke mana?</span></h1>
+    <p class="lead rv" style="--d:90ms">Pendataan minat dan bakat calon kader GMNI Fisipol UGM 2026/2027. Ceritakan apa yang ingin kamu pelajari, biro yang kamu incar, dan instansi yang ingin kamu kenal. Kami coba hubungkan.</p>
+    <div class="meta rv" style="--d:180ms">
+      <a class="btn" href="#isi">Mulai isi form</a>
+      <p>Sekitar 10 menit. Jawabanmu tersimpan di HP selama mengisi.</p>
+    </div>
+  </div>
+  <div>
+    <figure class="foto rv" style="--d:220ms"><div class="foto-wrap"><img src="assets/belajar-bersama.jpg" width="905" height="395" alt="Calon kader berdiri bersama di ruang kelas saat Kaderisasi Tingkat Dasar"></div><figcaption>Belajar bersama</figcaption></figure>
+    <div class="tanggal rv" style="--d:300ms"><span><b>8 biro</b>untuk dipilih</span><span><b>3 jalur</b>riset, lomba, project</span><span><b>Sampai 3</b>instansi impian</span></div>
+  </div>
+  </div>
+</section>
+
+<section class="paths" id="jalur">
+  <div class="wrap">
+    <h2 class="rv">Tiga jalur belajar</h2>
+    <p class="intro rv" style="--d:80ms">Di setiap biro kamu bisa belajar lewat satu atau beberapa jalur ini. Pilih yang paling dekat dengan caramu belajar, boleh lebih dari satu.</p>
+    <ul class="path-list">
+      <li class="rv"><span class="word">Riset</span><p><strong>Meneliti isu yang kamu pedulikan.</strong>Kajian kebijakan, riset lapangan di desa, menulis policy brief dan opini. Cocok kalau kamu suka membaca data dan bertanya kenapa.</p></li>
+      <li class="rv"><span class="word">Lomba</span><p><strong>Membawa nama komisariat ke luar.</strong>Esai, karya tulis ilmiah, debat, MUN, business plan, desain dan video. Kami bantu cari tim, pembimbing, dan teman latihan.</p></li>
+      <li class="rv"><span class="word">Project</span><p><strong>Membuat sesuatu yang bisa dipakai orang.</strong>Program pengabdian, kampanye, konten, usaha kecil, acara. Dari ide sampai jalan, bersama biro yang menaunginya.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="struktur" id="struktur">
+  <div class="wrap">
+    <h2 class="rv">Kepengurusan 2026/2027</h2>
+    <p class="intro rv" style="--d:80ms">Kenali dulu siapa mengurus apa. Tekan <b>Pilih biro ini</b> di biro yang menarik buatmu, nanti langsung masuk ke form sebagai pilihan pertama atau kedua.</p>
+
+    <div class="inti">
+      <div class="kom rv">
+        <div><h3>Komisaris</h3><p class="name">M. Salman Alfarisi Putra</p></div>
+        <p>Memimpin komisariat dan menentukan arah gerak satu periode. Mengambil keputusan akhir, memimpin rapat pleno, dan mewakili GMNI Fisipol UGM di hadapan cabang, kampus, dan organisasi lain.</p>
+      </div>
+      <div class="rv"><h3>Badan Kehormatan</h3><p class="name">Aiken Gimnastiar, Peter Gabriel Taiyoo Kardinopuro</p><p>Menjaga AD/ART dan kode etik kader. Menengahi perselisihan, memberi pertimbangan atas pelanggaran, dan mengevaluasi kinerja pengurus.</p></div>
+      <div class="rv" style="--d:70ms"><h3>Sekretaris Jenderal</h3><p class="name">Fayyaz Iftikhar</p><p>Menjaga kerja harian berjalan: mengatur alur antarbiro, menagih timeline program, dan menyiapkan rapat pengurus.</p></div>
+      <div class="rv" style="--d:140ms"><h3>Sekretaris</h3><p class="name">Hassan</p><p>Surat-menyurat, notulensi rapat, arsip organisasi, dan database anggota, termasuk data dari form ini.</p></div>
+      <div class="rv"><h3>Bendahara</h3><p class="name">Azzahra Mutiara, Benjamin Rasyad</p><p>Menyusun anggaran, mengelola iuran dan kas, mencatat setiap pengeluaran, dan membuat laporan keuangan tiap program.</p></div>
+    </div>
+
+    <div class="bidang">
+      <div>
+        <h3 class="rv">Bidang Internal</h3>
+        <p class="koor rv">Koordinator: Syafina Azzahra<span>Mengawal lima biro yang merawat kader dan kehidupan di dalam komisariat.</span></p>
+        <div id="biro-internal"></div>
+      </div>
+      <div>
+        <h3 class="rv">Bidang Eksternal</h3>
+        <p class="koor rv">Koordinator: Muhammad Faiz Wildan<span>Mengawal tiga biro yang membawa komisariat keluar kampus: ke organisasi lain, ke masyarakat, dan ke calon anggota.</span></p>
+        <div id="biro-eksternal"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="isi" id="isi">
+  <div class="wrap">
+    <div class="form-head">
+      <h2 class="rv">Isi form minat dan bakat</h2>
+      <p class="rv" style="--d:80ms">Tidak ada jawaban benar atau salah. Makin jujur dan spesifik, makin mudah kami mencarikan tempat belajar yang pas. Tanda <span class="req">*</span> wajib diisi.</p>
+    </div>
+
+    <div class="layout">
+      <div>
+        <form id="form" novalidate>
+          <fieldset>
+            <legend>Tentang kamu</legend>
+            <p class="hint">Supaya pengurus bisa menghubungimu lagi.</p>
+            <div class="f" data-req><label class="l" for="nama">Nama lengkap <span class="req">*</span></label><input type="text" id="nama" name="nama" autocomplete="name" maxlength="80"><p class="err">Tulis nama lengkapmu.</p></div>
+            <div class="row2">
+              <div class="f"><label class="l" for="panggilan">Nama panggilan</label><input type="text" id="panggilan" name="panggilan" maxlength="30"></div>
+              <div class="f group" data-req-radio="sapaan"><span class="l" id="sapaan-l">Sapaan <span class="req">*</span></span>
+                <div class="radios" role="radiogroup" aria-labelledby="sapaan-l">
+                  <label class="chip"><input type="radio" name="sapaan" value="Bung"><span>Bung</span></label>
+                  <label class="chip"><input type="radio" name="sapaan" value="Sarinah"><span>Sarinah</span></label>
+                </div><p class="err">Pilih salah satu.</p></div>
+            </div>
+            <div class="row2">
+              <div class="f" data-req><label class="l" for="prodi">Program studi <span class="req">*</span></label>
+                <select id="prodi" name="prodi"><option value="">Pilih prodi</option><option>Ilmu Pemerintahan / Politik dan Pemerintahan</option><option>Ilmu Hubungan Internasional</option><option>Ilmu Komunikasi</option><option>Manajemen dan Kebijakan Publik</option><option>Sosiologi</option><option>Pembangunan Sosial dan Kesejahteraan</option><option>Pascasarjana Fisipol</option><option>Di luar Fisipol</option></select><p class="err">Pilih prodimu.</p></div>
+              <div class="f" data-req><label class="l" for="angkatan">Angkatan <span class="req">*</span></label>
+                <select id="angkatan" name="angkatan"><option value="">Pilih angkatan</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>Sebelum 2023</option></select><p class="err">Pilih angkatanmu.</p></div>
+            </div>
+            <div class="row2">
+              <div class="f" data-req data-type="wa"><label class="l" for="wa">Nomor WhatsApp <span class="req">*</span></label><input type="tel" id="wa" name="wa" inputmode="tel" autocomplete="tel" placeholder="08xx atau 628xx" maxlength="18"><p class="err">Nomor WhatsApp belum benar.</p></div>
+              <div class="f" data-type="email"><label class="l" for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" maxlength="80"><p class="err">Alamat email belum benar.</p></div>
+            </div>
+            <div class="f"><label class="l" for="ig">Instagram <small>(boleh dikosongkan)</small></label><input type="text" id="ig" name="ig" placeholder="@namamu" maxlength="40"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Biro yang kamu incar</legend>
+            <p class="hint">Belum yakin? Baca lagi <a href="#struktur">deskripsi tiap biro</a>. Pilihan kedua membantu kami kalau satu biro terlalu ramai.</p>
+            <div class="row2">
+              <div class="f" data-req><label class="l" for="biro1">Pilihan pertama <span class="req">*</span></label><select id="biro1" name="biro1"><option value="">Pilih biro</option></select><p class="err">Pilih satu biro.</p></div>
+              <div class="f" data-type="beda"><label class="l" for="biro2">Pilihan kedua</label><select id="biro2" name="biro2"><option value="">Tidak ada</option></select><p class="err">Pilih biro yang berbeda dari pilihan pertama.</p></div>
+            </div>
+            <div class="f" data-req data-min="30"><label class="l" for="harapan">Apa yang kamu harapkan dari bergabung di biro ini? <span class="req">*</span></label><textarea id="harapan" name="harapan" maxlength="1200" placeholder="Contoh: Aku ingin belajar menulis kajian kebijakan agraria dan berani bicara di diskusi publik. Di Kastrat aku berharap bisa ikut riset lapangan, bukan cuma baca."></textarea><p class="err">Ceritakan sedikit lebih panjang, minimal satu atau dua kalimat.</p></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Jalur belajar</legend>
+            <p class="hint">Centang yang menarik buatmu, boleh lebih dari satu. Lalu tulis detailnya.</p>
+            <div class="group" id="jalur-group">
+              <div class="jalur">
+                <div class="jalur-item" data-j="Riset"><label><input type="checkbox" name="jalur" value="Riset"><span><b>Riset</b><span class="sub">Kajian, penelitian lapangan, policy brief, tulisan opini.</span></span></label>
+                  <div class="more"><div class="f"><label class="l" for="riset_topik">Isu atau topik yang ingin kamu teliti</label><textarea id="riset_topik" name="riset_topik" maxlength="600" placeholder="Contoh: konflik agraria di Kulon Progo, kebijakan pangan desa, upah pekerja platform"></textarea></div></div></div>
+                <div class="jalur-item" data-j="Lomba"><label><input type="checkbox" name="jalur" value="Lomba"><span><b>Lomba</b><span class="sub">Esai, KTI, debat, MUN, business plan, desain, video.</span></span></label>
+                  <div class="more">
+                    <span class="l">Jenis lomba yang kamu minati</span>
+                    <div class="chips" style="margin-bottom:1rem">
+                      <label class="chip"><input type="checkbox" name="lomba_jenis" value="Esai"><span>Esai</span></label>
+                      <label class="chip"><input type="checkbox" name="lomba_jenis" value="Karya tulis ilmiah"><span>Karya tulis ilmiah</span></label>
+                      <label class="chip"><input type="checkbox" name="lomba_jenis" value="Debat"><span>Debat</span></label>
+                      <label class="chip"><input type="checkbox" name="lomba_jenis" value="MUN"><span>MUN</span></label>
+                      <label class="chip"><input type="checkbox" name="lomba_jenis" value="Policy brief"><span>Policy brief</span></label>
+                      <label class="chip"><input type="checkbox" name="lomba_jenis" value="Business plan"><span>Business plan</span></label>
+                      <label class="chip"><input type="checkbox" name="lomba_jenis" value="Desain / poster"><span>Desain / poster</span></label>
+                      <label class="chip"><input type="checkbox" name="lomba_jenis" value="Video / film pendek"><span>Video / film pendek</span></label>
+                      <label class="chip"><input type="checkbox" name="lomba_jenis" value="Pidato / orasi"><span>Pidato / orasi</span></label>
+                    </div>
+                    <div class="f"><label class="l" for="lomba_detail">Lomba tertentu yang ingin kamu ikuti, atau pengalaman lombamu</label><textarea id="lomba_detail" name="lomba_detail" maxlength="600" placeholder="Contoh: ingin ikut lomba esai nasional bertema demokrasi, pernah juara 2 debat tingkat SMA"></textarea></div>
+                  </div></div>
+                <div class="jalur-item" data-j="Project"><label><input type="checkbox" name="jalur" value="Project"><span><b>Project</b><span class="sub">Program desa, kampanye, konten, usaha, acara.</span></span></label>
+                  <div class="more"><div class="f"><label class="l" for="project_ide">Project yang ingin kamu buat atau ikuti</label><textarea id="project_ide" name="project_ide" maxlength="600" placeholder="Contoh: kelas literasi digital untuk ibu-ibu di desa binaan, podcast diskusi mahasiswa, merchandise komisariat"></textarea></div></div></div>
+              </div>
+              <p class="err">Pilih minimal satu jalur.</p>
+            </div>
+            <div class="f group" id="utama-wrap" hidden style="margin-top:1.25rem"><span class="l" id="utama-l">Kalau harus memilih satu, mana yang paling kamu utamakan?</span><div class="radios" id="utama" role="radiogroup" aria-labelledby="utama-l"></div></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Yang ingin kamu pelajari</legend>
+            <p class="hint">Bukan hanya soal biro. Hal apa yang ingin kamu kuasai selama setahun ke depan?</p>
+            <div class="f" data-req data-min="20"><label class="l" for="belajar">Hal yang ingin kamu pelajari <span class="req">*</span></label><textarea id="belajar" name="belajar" maxlength="1000" placeholder="Contoh: menulis rilis sikap, analisis data survei, public speaking, mengelola anggaran acara, memahami Marhaenisme lebih dalam"></textarea><p class="err">Tulis minimal satu hal yang ingin kamu pelajari.</p></div>
+            <span class="l">Kemampuan yang sudah kamu punya</span>
+            <div class="chips" style="margin-bottom:1rem">
+              <label class="chip"><input type="checkbox" name="skill" value="Menulis"><span>Menulis</span></label>
+              <label class="chip"><input type="checkbox" name="skill" value="Public speaking"><span>Public speaking</span></label>
+              <label class="chip"><input type="checkbox" name="skill" value="Riset dan analisis data"><span>Riset dan analisis data</span></label>
+              <label class="chip"><input type="checkbox" name="skill" value="Desain grafis"><span>Desain grafis</span></label>
+              <label class="chip"><input type="checkbox" name="skill" value="Foto dan video"><span>Foto dan video</span></label>
+              <label class="chip"><input type="checkbox" name="skill" value="Menyusun acara"><span>Menyusun acara</span></label>
+              <label class="chip"><input type="checkbox" name="skill" value="Negosiasi dan lobi"><span>Negosiasi dan lobi</span></label>
+              <label class="chip"><input type="checkbox" name="skill" value="Jualan dan wirausaha"><span>Jualan dan wirausaha</span></label>
+              <label class="chip"><input type="checkbox" name="skill" value="Bahasa asing"><span>Bahasa asing</span></label>
+              <label class="chip"><input type="checkbox" name="skill" value="Coding / web"><span>Coding / web</span></label>
+              <label class="chip"><input type="checkbox" name="skill" value="Fasilitasi warga"><span>Fasilitasi warga</span></label>
+              <label class="chip"><input type="checkbox" name="skill" value="Seni dan musik"><span>Seni dan musik</span></label>
+            </div>
+            <div class="f"><label class="l" for="skill_lain">Kemampuan lain atau pengalaman organisasi</label><textarea id="skill_lain" name="skill_lain" maxlength="600" placeholder="Contoh: ketua OSIS, bisa Canva dan Premiere, aktif di komunitas baca"></textarea></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Instansi yang ingin kamu kenal</legend>
+            <p class="hint">Ingin belajar dari organisasi, lembaga, kementerian, NGO, media, atau perusahaan tertentu? Tulis di sini.</p>
+            <div class="note"><p>Biro Hubungan Eksternal akan mencoba menghubungkanmu, setidaknya untuk berkenalan dengan orang di sana, lalu kalau memungkinkan belajar atau magang. Kami tidak menjanjikan magang, tapi kami usahakan.</p></div>
+            <div id="inst-list"></div>
+            <button type="button" class="addbtn" id="add-inst">Tambah instansi</button>
+          </fieldset>
+
+          <fieldset>
+            <legend>Waktu dan catatan</legend>
+            <div class="f group" data-req-radio="waktu"><span class="l" id="waktu-l">Waktu yang bisa kamu berikan per minggu <span class="req">*</span></span>
+              <div class="radios" role="radiogroup" aria-labelledby="waktu-l">
+                <label class="chip"><input type="radio" name="waktu" value="Kurang dari 3 jam"><span>Kurang dari 3 jam</span></label>
+                <label class="chip"><input type="radio" name="waktu" value="3 sampai 6 jam"><span>3 sampai 6 jam</span></label>
+                <label class="chip"><input type="radio" name="waktu" value="6 sampai 10 jam"><span>6 sampai 10 jam</span></label>
+                <label class="chip"><input type="radio" name="waktu" value="Lebih dari 10 jam"><span>Lebih dari 10 jam</span></label>
+              </div><p class="err">Pilih salah satu.</p></div>
+            <div class="f"><label class="l" for="catatan">Ada yang ingin kamu sampaikan ke pengurus?</label><textarea id="catatan" name="catatan" maxlength="800" placeholder="Pertanyaan, kekhawatiran, atau ide untuk komisariat"></textarea></div>
+            <div class="f group" id="consent-wrap"><label class="consent"><input type="checkbox" id="setuju" name="setuju"><span>Aku setuju data ini disimpan dan dibaca oleh pengurus DPK GMNI Fisipol UGM untuk penempatan biro dan menghubungkanku dengan instansi yang kutulis. Data tidak dibagikan ke pihak lain tanpa izinku. <span class="req">*</span></span></label><p class="err">Centang persetujuan ini untuk mengirim.</p></div>
+          </fieldset>
+
+          <div class="submit-row">
+            <button class="btn" type="submit" id="kirim">Kirim jawaban</button>
+            <p>Salah isi? Kirim lagi dengan nomor WhatsApp yang sama, jawaban lama akan diganti.</p>
+          </div>
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="done" id="done" tabindex="-1">
+          <h3 id="done-h">Terima kasih</h3>
+          <p id="done-p">Jawabanmu sudah kami terima.</p>
+          <p>Pengurus Biro Pengembangan Kader akan menghubungimu lewat WhatsApp setelah pendataan ditutup.</p>
+          <button class="btn" type="button" id="ubah">Ubah jawaban</button>
+        </div>
+      </div>
+
+      <aside class="kartu" aria-label="Ringkasan jawabanmu">
+        <h3>Kartu minatmu</h3>
+        <p class="nm" id="k-nama">Namamu</p>
+        <p class="sp" id="k-sub">Prodi dan angkatan</p>
+        <dl>
+          <dt>Biro</dt><dd id="k-biro" class="empty">Belum dipilih</dd>
+          <dt>Jalur belajar</dt><dd id="k-jalur" class="empty">Belum dipilih</dd>
+          <dt>Ingin kenal</dt><dd id="k-inst" class="empty">Belum ada instansi</dd>
+          <dt>Waktu per minggu</dt><dd id="k-waktu" class="empty">Belum dipilih</dd>
+        </dl>
+        <div class="prog" aria-hidden="true"><i id="k-bar"></i></div>
+        <p class="prog-t" id="k-prog">0 dari 8 isian wajib</p>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="pola" aria-hidden="true"></div>
+  <div class="wrap inner">
+    <p class="big"><img src="assets/perisai-gmni.png" alt="" width="256" height="308">GMNI Fisipol UGM</p>
+    <div class="cols">
+      <p>Dewan Pengurus Komisariat GMNI Fisipol UGM, kepengurusan 2026/2027.</p>
+      <p>Pendataan ini dikelola Biro Pengembangan Kader, Kabiro Amalia Rizki Ramadhani.</p>
+      <p>Pertanyaan soal instansi dan relasi: Biro Hubungan Eksternal, Kabiro Akbar Bayu Laksono.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============ KONFIGURASI ============ */
+const CONFIG = {
+  // URL Web App dari Apps Script (lihat PANDUAN.md). Kosong = mode uji, jawaban hanya disimpan di HP.
+  SCRIPT_URL: "https://script.google.com/macros/s/AKfycbzcbcQlwJAnulZ_0-wqFH93-xPTfiZplPc-kzivBJjiMtxvXPuETJxRVDxieAtT7c8NfQ/exec",
+  STORE: "gmni-minat-2026",
+  MAX_INST: 3
+};
+
+const BIRO = [
+  {id:"Medinfo",bidang:"internal",nama:"Media dan Informasi",kabiro:"Regina Rovelly",jd:"Mengelola Instagram dan kanal komisariat: desain, foto, video, dan tulisan. Mendokumentasikan setiap kegiatan dan menjaga satu suara visual GMNI Fisipol UGM."},
+  {id:"Pengembangan Kader",bidang:"internal",nama:"Pengembangan Kader",kabiro:"Amalia Rizki Ramadhani",jd:"Merancang kaderisasi setelah KTD: diskusi rutin, daftar bacaan Marhaenisme, mentoring, dan pemetaan minat bakat seperti form ini, supaya tiap kader punya jalur tumbuh."},
+  {id:"Kastrat",bidang:"internal",nama:"Kajian Strategis",kabiro:"Bayu",jd:"Mengkaji isu kampus, daerah, dan nasional. Menulis kajian dan rilis sikap, mengadakan diskusi publik, dan menyiapkan bahan advokasi."},
+  {id:"Ekraf",bidang:"internal",nama:"Ekonomi Kreatif",kabiro:"M. Hafidz Aqeela",jd:"Menghidupi kas komisariat lewat usaha dana, merchandise, dan kerja sama sponsor. Tempat belajar wirausaha dan mengelola produk dari nol."},
+  {id:"Gerakan Sarinah",bidang:"internal",nama:"Gerakan Sarinah",kabiro:"Puan Aulia Balqis",jd:"Mengangkat isu perempuan dan kesetaraan gender: kajian, kampanye, dan pendampingan. Menjaga komisariat tetap jadi ruang aman bagi semua kader."},
+  {id:"Hubungan Eksternal",bidang:"eksternal",nama:"Hubungan Eksternal",kabiro:"Akbar Bayu Laksono",jd:"Merawat relasi dengan cabang, organisasi Cipayung, BEM, alumni, dan instansi. Biro ini yang menghubungkan kader dengan lembaga yang ingin mereka kenal."},
+  {id:"Pengabdian Masyarakat",bidang:"eksternal",nama:"Pengabdian Masyarakat",kabiro:"Fata Rozin Jahfal",jd:"Turun ke desa dan warga: live in, program desa binaan, dan kunjungan lapangan. Belajar langsung dari petani, buruh, dan komunitas."},
+  {id:"Penjaringan Anggota",bidang:"eksternal",nama:"Penjaringan Anggota",kabiro:"Gilang Watuhumalang",jd:"Mengajak mahasiswa baru mengenal GMNI: open recruitment, roadshow, dan pendampingan calon kader sampai mengikuti KTD."}
+];
+
+const $ = (s,r=document)=>r.querySelector(s);
+const $$ = (s,r=document)=>[...r.querySelectorAll(s)];
+const form = $("#form");
+
+/* ---- struktur: daftar biro + tombol pilih ---- */
+function renderBiro(){
+  ["internal","eksternal"].forEach(b=>{
+    const box = $("#biro-"+b);
+    BIRO.filter(x=>x.bidang===b).forEach((x,i)=>{
+      const el = document.createElement("article");
+      el.className="biro rv"; el.style.setProperty("--d",(i*70)+"ms"); el.dataset.id=x.id;
+      el.innerHTML = `<div class="top"><h4></h4><button type="button" class="pick">Pilih biro ini</button></div><p class="kabiro"></p><p class="jd"></p>`;
+      $("h4",el).textContent = "Biro "+x.nama;
+      $(".kabiro",el).textContent = "Kabiro: "+x.kabiro;
+      $(".jd",el).textContent = x.jd;
+      $(".pick",el).addEventListener("click",()=>pickBiro(x.id));
+      box.appendChild(el);
+    });
+  });
+  ["biro1","biro2"].forEach(id=>{
+    const s = $("#"+id);
+    BIRO.forEach(x=>{const o=document.createElement("option");o.value=x.id;o.textContent="Biro "+x.nama;s.appendChild(o);});
+  });
+}
+function pickBiro(id){
+  const b1=$("#biro1"), b2=$("#biro2");
+  if(b1.value===id || b2.value===id){ /* sudah dipilih: lepas */
+    if(b1.value===id){b1.value=b2.value;b2.value="";} else b2.value="";
+  } else if(!b1.value) b1.value=id;
+  else b2.value=id;
+  update(); save();
+  const btn = $(`.biro[data-id="${CSS.escape(id)}"] .pick`);
+  if(btn) btn.focus({preventScroll:true});
+}
+function syncBiroCards(){
+  const v1=$("#biro1").value, v2=$("#biro2").value;
+  $$(".biro").forEach(el=>{
+    const id=el.dataset.id, p=$(".pick",el);
+    el.classList.toggle("is-1",id===v1); el.classList.toggle("is-2",id===v2);
+    p.textContent = id===v1 ? "Pilihan pertama · lepas" : id===v2 ? "Pilihan kedua · lepas" : "Pilih biro ini";
+    p.setAttribute("aria-pressed", id===v1||id===v2 ? "true":"false");
+  });
+}
+
+/* ---- instansi ---- */
+const BENTUK = ["Kenal orang di sana","Belajar dan diskusi","Magang","Riset bersama","Ikut program atau acara"];
+function addInst(data={}){
+  const list=$("#inst-list"); const n=list.children.length;
+  if(n>=CONFIG.MAX_INST) return;
+  const el=document.createElement("div"); el.className="inst";
+  el.innerHTML=`<div class="top"><b></b><button type="button" class="linkbtn">Hapus</button></div>
+  <div class="row2">
+    <div class="f"><label class="l">Nama organisasi atau instansi</label><input type="text" data-k="nama" maxlength="100" placeholder="Contoh: Bappenas, LBH Yogyakarta, Tempo"></div>
+    <div class="f"><label class="l">Bagian atau bidang yang dituju</label><input type="text" data-k="bidang" maxlength="100" placeholder="Contoh: Direktorat Pangan, divisi riset"></div>
+  </div>
+  <span class="l">Yang kamu harapkan dari sana</span>
+  <div class="chips" style="margin-bottom:1rem">${BENTUK.map(b=>`<label class="chip"><input type="checkbox" data-k="bentuk" value="${b}"><span>${b}</span></label>`).join("")}</div>
+  <div class="f" style="margin-bottom:0"><label class="l">Kenapa instansi ini?</label><textarea data-k="alasan" maxlength="500" style="min-height:90px" placeholder="Contoh: ingin tahu cara kebijakan pangan dibuat dari dalam"></textarea></div>`;
+  const uid="i"+Date.now()+Math.random().toString(16).slice(2,6);
+  $$("[data-k]",el).forEach((f,i)=>{ if(f.type!=="checkbox"){f.id=uid+i; f.closest(".f").querySelector("label").htmlFor=f.id;} });
+  $$("input[data-k=nama],input[data-k=bidang],textarea",el).forEach(f=>{f.value=data[f.dataset.k]||"";});
+  $$("input[data-k=bentuk]",el).forEach(c=>{c.checked=(data.bentuk||[]).includes(c.value);});
+  $(".linkbtn",el).addEventListener("click",()=>{el.remove();renumber();update();save();});
+  list.appendChild(el); renumber();
+}
+function renumber(){
+  $$("#inst-list .inst").forEach((el,i)=>{$(".top b",el).textContent="Instansi "+(i+1);});
+  $("#add-inst").hidden = $("#inst-list").children.length>=CONFIG.MAX_INST;
+  $("#add-inst").textContent = $("#inst-list").children.length ? "Tambah instansi lain" : "Tambah instansi";
+}
+function readInst(){
+  return $$("#inst-list .inst").map(el=>({
+    nama:$("[data-k=nama]",el).value.trim(),
+    bidang:$("[data-k=bidang]",el).value.trim(),
+    bentuk:$$("[data-k=bentuk]:checked",el).map(c=>c.value),
+    alasan:$("[data-k=alasan]",el).value.trim()
+  })).filter(x=>x.nama);
+}
+
+/* ---- data ---- */
+function collect(){
+  const v=n=>(form.elements[n]?.value||"").trim();
+  const checks=n=>$$(`[name="${n}"]:checked`,form).map(c=>c.value);
+  return {
+    nama:v("nama"),panggilan:v("panggilan"),sapaan:(checks("sapaan")[0]||""),
+    prodi:v("prodi"),angkatan:v("angkatan"),wa:v("wa"),email:v("email"),ig:v("ig"),
+    biro1:v("biro1"),biro2:v("biro2"),harapan:v("harapan"),
+    jalur:checks("jalur"),jalur_utama:(checks("utama")[0]||""),
+    riset_topik:v("riset_topik"),lomba_jenis:checks("lomba_jenis"),lomba_detail:v("lomba_detail"),project_ide:v("project_ide"),
+    belajar:v("belajar"),skill:checks("skill"),skill_lain:v("skill_lain"),
+    instansi:readInst(),waktu:(checks("waktu")[0]||""),catatan:v("catatan"),setuju:$("#setuju").checked
+  };
+}
+function normWa(s){let d=String(s).replace(/\D/g,""); if(d.startsWith("0")) d="62"+d.slice(1); else if(d.startsWith("8")) d="62"+d; return d;}
+
+/* ---- validasi ---- */
+function check(show){
+  const d=collect(); const bad=[];
+  const mark=(el,isBad)=>{ if(show) el.classList.toggle("bad",isBad); if(isBad) bad.push(el); };
+  $$("[data-req]",form).forEach(f=>{
+    const inp=$("input,select,textarea",f); const val=inp.value.trim();
+    let b=!val; if(f.dataset.min) b = val.length < +f.dataset.min; if(inp.id==="nama") b = val.length<3;
+    if(f.dataset.type==="wa") b = !/^62\d{8,13}$/.test(normWa(val));
+    mark(f,b);
+  });
+  $$("[data-req-radio]",form).forEach(f=>mark(f,!$(`[name="${f.dataset.reqRadio}"]:checked`,form)));
+  const em=$("[data-type=email]"); mark(em, !!d.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email));
+  const b2=$("[data-type=beda]"); mark(b2, !!d.biro2 && d.biro2===d.biro1);
+  mark($("#jalur-group"), d.jalur.length===0);
+  mark($("#consent-wrap"), !d.setuju);
+  return bad;
+}
+const REQ_COUNT = ()=>{
+  const d=collect();
+  const items=[d.nama.length>=3, !!d.sapaan, !!d.prodi, !!d.angkatan, /^62\d{8,13}$/.test(normWa(d.wa)), !!d.biro1 && d.harapan.length>=30, d.jalur.length>0, d.belajar.length>=20 && !!d.waktu];
+  return items.filter(Boolean).length;
+};
+
+/* ---- kartu minat ---- */
+function setDD(id,text,empty){const el=$("#"+id); el.textContent=text||empty; el.classList.toggle("empty",!text);}
+function update(){
+  const d=collect();
+  $("#k-nama").textContent = d.panggilan || d.nama.split(" ")[0] || "Namamu";
+  $("#k-sub").textContent = [d.sapaan, d.prodi && d.prodi.replace(/ \/.*$/,""), d.angkatan && "angkatan "+d.angkatan].filter(Boolean).join(" · ") || "Prodi dan angkatan";
+  const bn=id=>BIRO.find(x=>x.id===id)?.nama;
+  setDD("k-biro",[d.biro1&&bn(d.biro1),d.biro2&&"cadangan: "+bn(d.biro2)].filter(Boolean).join(" · "),"Belum dipilih");
+  setDD("k-jalur",d.jalur.map(j=>j===d.jalur_utama?j+" (utama)":j).join(", "),"Belum dipilih");
+  setDD("k-inst",d.instansi.map(i=>i.nama).join(", "),"Belum ada instansi");
+  setDD("k-waktu",d.waktu,"Belum dipilih");
+  const c=REQ_COUNT(); $("#k-bar").style.width=(c/8*100)+"%"; $("#k-prog").textContent=c===8?"Semua isian wajib lengkap":c+" dari 8 isian wajib";
+  // jalur toggles
+  $$(".jalur-item").forEach(it=>it.classList.toggle("on",$("input",it).checked));
+  const ut=$("#utama"), cur=d.jalur_utama;
+  if(d.jalur.length>1){
+    $("#utama-wrap").hidden=false;
+    const key=d.jalur.join("|");
+    if(ut.dataset.key!==key){
+      ut.dataset.key=key;
+      ut.innerHTML=d.jalur.map(j=>`<label class="chip"><input type="radio" name="utama" value="${j}"${j===cur?" checked":""}><span>${j}</span></label>`).join("");
+    }
+  } else {$("#utama-wrap").hidden=true; ut.innerHTML=""; ut.dataset.key="";}
+  syncBiroCards();
+}
+
+/* ---- simpan draf di HP ---- */
+function save(){ try{ localStorage.setItem(CONFIG.STORE+":draf",JSON.stringify(collect())); }catch(e){} }
+function restore(){
+  let d; try{ d=JSON.parse(localStorage.getItem(CONFIG.STORE+":draf")||"null"); }catch(e){}
+  if(!d) return;
+  ["nama","panggilan","prodi","angkatan","wa","email","ig","biro1","biro2","harapan","riset_topik","lomba_detail","project_ide","belajar","skill_lain","catatan"].forEach(k=>{ if(form.elements[k] && d[k]!=null) form.elements[k].value=d[k]; });
+  [["sapaan",[d.sapaan]],["jalur",d.jalur],["lomba_jenis",d.lomba_jenis],["skill",d.skill],["waktu",[d.waktu]]].forEach(([n,vals])=>{
+    $$(`[name="${n}"]`,form).forEach(c=>{c.checked=(vals||[]).includes(c.value);});
+  });
+  (d.instansi||[]).forEach(i=>addInst(i));
+  $("#setuju").checked=!!d.setuju;
+  update();
+  if(d.jalur_utama){const r=$(`[name="utama"][value="${CSS.escape(d.jalur_utama)}"]`); if(r){r.checked=true; update();}}
+}
+
+/* ---- kirim ---- */
+async function submit(e){
+  e.preventDefault();
+  const bad=check(true); const st=$("#status");
+  if(bad.length){
+    st.className="status bad"; st.textContent="Masih ada "+bad.length+" isian yang perlu dilengkapi.";
+    bad[0].scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});
+    const f=$("input,select,textarea",bad[0]); if(f) setTimeout(()=>f.focus({preventScroll:true}),350);
+    return;
+  }
+  const d=collect(); d.wa=normWa(d.wa); d.action="minat"; d.ua=navigator.userAgent.slice(0,160);
+  const btn=$("#kirim"); btn.disabled=true; btn.textContent="Mengirim...";
+  st.className="status"; st.textContent="";
+  try{
+    if(CONFIG.SCRIPT_URL){
+      const r=await fetch(CONFIG.SCRIPT_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d)});
+      const j=await r.json();
+      if(!j.ok) throw new Error(j.error||"gagal");
+      d._update=!!j.diperbarui;
+    } else {
+      await new Promise(r=>setTimeout(r,600)); d._uji=true;
+    }
+    localStorage.setItem(CONFIG.STORE+":terkirim",new Date().toISOString());
+    showDone(d);
+  }catch(err){
+    st.className="status bad";
+    st.textContent = err.message==="tutup" ? "Pendataan sudah ditutup. Hubungi pengurus Biro Pengembangan Kader." : "Gagal mengirim. Periksa koneksi internetmu lalu tekan Kirim lagi. Jawabanmu tetap tersimpan di HP ini.";
+  }finally{ btn.disabled=false; btn.textContent="Kirim jawaban"; }
+}
+function showDone(d){
+  form.hidden=true; const done=$("#done"); done.classList.add("show");
+  $("#done-h").textContent="Terima kasih, "+(d.sapaan?d.sapaan+" ":"")+(d.panggilan||d.nama.split(" ")[0]);
+  $("#done-p").textContent = d._uji ? "Mode uji: jawaban belum tersambung ke Google Sheet pengurus. Isi SCRIPT_URL dulu (lihat PANDUAN.md)."
+    : d._update ? "Jawabanmu yang lama sudah diganti dengan yang baru." : "Jawabanmu sudah masuk ke data pengurus.";
+  done.focus(); done.scrollIntoView({block:"center"});
+}
+$("#ubah").addEventListener("click",()=>{ form.hidden=false; $("#done").classList.remove("show"); $("#nama").focus(); });
+
+/* ---- init ---- */
+renderBiro();
+$("#add-inst").addEventListener("click",()=>{addInst(); const l=$$("#inst-list .inst").pop(); $("input",l).focus(); save();});
+form.addEventListener("input",()=>{update(); save(); if(form.dataset.tried) check(true);});
+form.addEventListener("change",()=>{update(); save(); if(form.dataset.tried) check(true);});
+form.addEventListener("submit",e=>{form.dataset.tried="1"; submit(e);});
+restore(); if(!$("#inst-list").children.length) renumber(); update();
+
+/* ---- muncul saat discroll ---- */
+if("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{rootMargin:"0px 0px -8% 0px"});
+  $$(".rv").forEach(el=>io.observe(el));
+} else $$(".rv").forEach(el=>el.classList.add("in"));
+</script>
+</body>
+</html>
